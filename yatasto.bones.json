@@ -1,0 +1,341 @@
+{
+  "version": 3,
+  "input": "rigged.glb",
+  "parts": "parts.glb",
+  "output": "yatasto.glb",
+  "card": {
+    "id": "yatasto",
+    "sex": "Male",
+    "hair": "long",
+    "ears": "medium",
+    "headwear": "tiny yellow fedora with a black band beside the base of the ear (right ear)",
+    "garments": [
+      "fitted light-blue tango vest with black satin lapels over a white shirt collar",
+      "yellow knotted neckerchief",
+      "long fitted light-blue sleeves with black hoops",
+      "high-waisted slim black trousers",
+      "black-and-white spectator shoes",
+      "red carnation on the lapel"
+    ],
+    "underlayer": "auto",
+    "skirt": "auto",
+    "tailStub": "auto"
+  },
+  "hairColour": "#311B1B",
+  "hairTear": {
+    "edges": 0,
+    "vertsReweighted": 0,
+    "left": 0
+  },
+  "twoSided": 6,
+  "hiddenPieces": 0,
+  "hairTies": [],
+  "skirtTiers": [],
+  "layerBones": 0,
+  "hemOnBody": [
+    {
+      "part": "tripo_part_2",
+      "vertices": 248
+    }
+  ],
+  "hairFromFace": null,
+  "lowFaceDetails": 0,
+  "faceBelowNeck": 5,
+  "hairOnFace": 1282,
+  "skinUnhaired": 0,
+  "trinketsPinned": 0,
+  "ornamentUnderHair": null,
+  "hair": {
+    "style": "long",
+    "length": 0.144,
+    "chains": [
+      [
+        "hair_1_1",
+        "hair_1_2",
+        "hair_1_3",
+        "hair_1_4",
+        "hair_1_5",
+        "hair_1_6"
+      ],
+      [
+        "hair_2_1",
+        "hair_2_2",
+        "hair_2_3",
+        "hair_2_4",
+        "hair_2_5",
+        "hair_2_6"
+      ],
+      [
+        "hair_3_1",
+        "hair_3_2",
+        "hair_3_3",
+        "hair_3_4",
+        "hair_3_5",
+        "hair_3_6"
+      ]
+    ],
+    "thickness": [
+      [
+        0.00800000037997961,
+        0.00800000037997961,
+        0.04280000180006027,
+        0.009800000116229057,
+        0.010400000028312206,
+        0.010400000028312206
+      ],
+      [
+        0.03779999911785126,
+        0.02280000038444996,
+        0.020800000056624413,
+        0.018200000748038292,
+        0.015399999916553497,
+        0.012199999764561653
+      ],
+      [
+        0.043800000101327896,
+        0.027300000190734863,
+        0.02969999983906746,
+        0.031300000846385956,
+        0.027000000700354576,
+        0.022600000724196434
+      ]
+    ],
+    "front": [],
+    "tied": []
+  },
+  "armRadius": {
+    "upper": 0.0366,
+    "elbow": 0.0269
+  },
+  "ears": {
+    "size": "medium",
+    "length": 0.076,
+    "bones": {
+      "ear_L": [
+        "ear_L_1",
+        "ear_L_2"
+      ],
+      "ear_R": [
+        "ear_R_1",
+        "ear_R_2"
+      ]
+    }
+  },
+  "garment": {
+    "chains": [],
+    "top": 0.0,
+    "hem": 0.0,
+    "legRadius": {
+      "hip": 0.0523,
+      "knee": 0.0699,
+      "ankle": 0.0351
+    }
+  },
+  "cape": {
+    "chains": []
+  },
+  "underlayer": {
+    "meshes": [
+      "TorsoCore"
+    ],
+    "shorts": null,
+    "seat": null
+  },
+  "trims": [],
+  "coatTails": null,
+  "legShell": [],
+  "waistbandUnderTop": 100,
+  "partRoles": {
+    "hair": 1,
+    "face": 16,
+    "torso": 8,
+    "leg": 1,
+    "hand": 2,
+    "arm": 2,
+    "headwear": 1,
+    "shoe": 6,
+    "ear_R": 1,
+    "ear_L": 1
+  },
+  "earPieces": {
+    "parts": [],
+    "islands": 0
+  },
+  "holesPatched": 0,
+  "tailFacesRemoved": 0,
+  "tailStubFacesRemoved": 0,
+  "armClearance": {
+    "idle.001": {
+      "insideBefore": -0.01640000008046627,
+      "insideAfter": 0.0
+    },
+    "run.001": {
+      "insideBefore": -0.028699999675154686,
+      "insideAfter": 0.0
+    }
+  },
+  "bakedLighting": {
+    "k": 0.141,
+    "applied": true
+  },
+  "paintedShading": {
+    "before": 1.0,
+    "added": 0.0
+  },
+  "backHaze": {
+    "A": [
+      0.613,
+      0.4,
+      0.4
+    ],
+    "B": [
+      0.181,
+      0.222,
+      0.301
+    ],
+    "hazy": false,
+    "pairs": {
+      "arm": {
+        "front": [
+          0.004,
+          0.004,
+          0.008
+        ],
+        "back": [
+          0.51,
+          0.6,
+          0.725
+        ],
+        "spread": 0.349
+      },
+      "hair": {
+        "front": [
+          0.208,
+          0.118,
+          0.114
+        ],
+        "back": [
+          0.208,
+          0.118,
+          0.122
+        ],
+        "spread": 0.318
+      },
+      "hand": {
+        "front": [
+          0.659,
+          0.533,
+          0.447
+        ],
+        "back": [
+          0.671,
+          0.514,
+          0.447
+        ],
+        "spread": 0.424
+      },
+      "leg": {
+        "front": [
+          0.114,
+          0.114,
+          0.122
+        ],
+        "back": [
+          0.106,
+          0.106,
+          0.118
+        ],
+        "spread": 0.075
+      },
+      "shoe": {
+        "front": [
+          0.122,
+          0.118,
+          0.125
+        ],
+        "back": [
+          0.09,
+          0.09,
+          0.094
+        ],
+        "spread": 0.584
+      }
+    },
+    "parts": [
+      "arm",
+      "hair",
+      "hand",
+      "leg",
+      "shoe"
+    ],
+    "lifted": [
+      "arm"
+    ]
+  },
+  "peplum": {
+    "hem": 0.5456766486167908,
+    "hipJoint": 0.5292968153953552,
+    "vertices": 225,
+    "takeTopBones": 276
+  },
+  "shoulderPieces": [],
+  "clothShell": {
+    "innerPoints": 976,
+    "crossedBefore": 0,
+    "crossedAfter": 0,
+    "bonesCopied": 33,
+    "thickness": 0.0038999998942017555,
+    "peplum": true,
+    "otherPartSkipped": 0
+  },
+  "clothFolds": {
+    "faces": 0,
+    "otherFaces": 5,
+    "poseFaces": 3,
+    "leftAfter": 0
+  },
+  "palms": {
+    "hands": {
+      "Left": {
+        "back": "#EAD8CC",
+        "palmBefore": "#916458",
+        "brightnessBefore": 0.5,
+        "wasOk": false,
+        "palmAfter": "#DEB7AB",
+        "brightnessAfter": 0.87,
+        "paintedTexels": 177366
+      },
+      "Right": {
+        "back": "#E9D6CB",
+        "palmBefore": "#936558",
+        "brightnessBefore": 0.51,
+        "wasOk": false,
+        "palmAfter": "#DEB7AB",
+        "brightnessAfter": 0.88,
+        "paintedTexels": 175391
+      }
+    },
+    "repainted": true,
+    "palmsMatchSkin": true
+  },
+  "animUnits": {
+    "fixed": false,
+    "animations": []
+  },
+  "skirtBonesMovedOut": [],
+  "checks": {
+    "partsMatched": true,
+    "noTail": true,
+    "bothEars": true,
+    "earSizeMatchesCard": true,
+    "hairFound": true,
+    "skirtMatchesCard": true,
+    "capeMatchesCard": true,
+    "safetyShorts": true,
+    "handsClear": true,
+    "backMatchesFront": true,
+    "clothWallsClear": true,
+    "noClothFolds": true,
+    "palmsMatchSkin": true
+  }
+}

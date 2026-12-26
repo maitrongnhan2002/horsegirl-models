@@ -1,0 +1,335 @@
+{
+  "version": 3,
+  "input": "rey-magnerio_rigged.glb",
+  "parts": "rey-magnerio_parts.glb",
+  "output": "rey-magnerio.glb",
+  "card": {
+    "id": "rey-magnerio",
+    "sex": "Male",
+    "hair": "short",
+    "ears": "large",
+    "headwear": "tiny tilted gold crown with a pink gem beside the base of the ear (right ear)",
+    "garments": [
+      "fitted hip-length ring jacket with stand collar",
+      "boxing hand-wrap cuffs",
+      "gold championship belt",
+      "fitted shorts",
+      "full-length leggings",
+      "lace-up boxing boots"
+    ],
+    "underlayer": "auto",
+    "skirt": "auto",
+    "tailStub": "auto"
+  },
+  "hairColour": "#503538",
+  "hairTear": {
+    "edges": 0,
+    "vertsReweighted": 0,
+    "left": 0
+  },
+  "twoSided": 18,
+  "hiddenPieces": 0,
+  "hairTies": [],
+  "skirtTiers": [],
+  "layerBones": 0,
+  "hemOnBody": [
+    {
+      "part": "tripo_part_4",
+      "vertices": 24
+    },
+    {
+      "part": "tripo_part_3",
+      "vertices": 439
+    },
+    {
+      "part": "tripo_part_16",
+      "vertices": 446
+    }
+  ],
+  "hairFromFace": null,
+  "lowFaceDetails": 0,
+  "faceBelowNeck": 0,
+  "hairOnFace": 733,
+  "skinUnhaired": 0,
+  "trinketsPinned": 0,
+  "ornamentUnderHair": null,
+  "hair": {
+    "style": "short",
+    "length": 0.24,
+    "chains": [],
+    "thickness": [],
+    "front": [],
+    "tied": []
+  },
+  "armRadius": {
+    "upper": 0.07,
+    "elbow": 0.0364
+  },
+  "ears": {
+    "size": "large",
+    "length": 0.101,
+    "bones": {
+      "ear_L": [
+        "ear_L_1",
+        "ear_L_2"
+      ],
+      "ear_R": [
+        "ear_R_1",
+        "ear_R_2"
+      ]
+    }
+  },
+  "garment": {
+    "chains": [],
+    "top": 0.0,
+    "hem": 0.0,
+    "legRadius": {
+      "hip": 0.0453,
+      "knee": 0.0719,
+      "ankle": 0.0369
+    }
+  },
+  "cape": {
+    "chains": []
+  },
+  "underlayer": {
+    "meshes": [
+      "TorsoCore"
+    ],
+    "shorts": null,
+    "seat": null
+  },
+  "trims": [
+    {
+      "part": "4",
+      "on": "8",
+      "vertices": 107
+    },
+    {
+      "part": "6",
+      "on": "15",
+      "vertices": 101
+    },
+    {
+      "part": "19",
+      "on": "8",
+      "vertices": 107
+    },
+    {
+      "part": "22",
+      "on": "8",
+      "vertices": 115
+    },
+    {
+      "part": "34",
+      "on": "8",
+      "vertices": 111
+    },
+    {
+      "part": "35",
+      "on": "2",
+      "vertices": 107
+    },
+    {
+      "part": "50",
+      "on": "2",
+      "vertices": 102
+    }
+  ],
+  "coatTails": null,
+  "legShell": [
+    {
+      "outer": "8",
+      "inner": "20",
+      "vertices": 177
+    },
+    {
+      "outer": "8",
+      "inner": "37",
+      "vertices": 179
+    }
+  ],
+  "waistbandUnderTop": 153,
+  "partRoles": {
+    "hair": 2,
+    "face": 15,
+    "arm": 4,
+    "torso": 9,
+    "ear_R": 1,
+    "leg": 58,
+    "hand": 3,
+    "headwear": 2,
+    "shoe": 36,
+    "ear_L": 1
+  },
+  "earPieces": {
+    "parts": [],
+    "islands": 0
+  },
+  "tailFacesRemoved": 0,
+  "tailStubFacesRemoved": 0,
+  "armClearance": {
+    "idle.001": {
+      "insideBefore": -0.0020000000949949026,
+      "insideAfter": 0.0
+    },
+    "run.001": {
+      "insideBefore": -0.017400000244379044,
+      "insideAfter": 0.0
+    }
+  },
+  "bakedLighting": {
+    "k": 0.146,
+    "applied": true
+  },
+  "paintedShading": {
+    "before": 0.084,
+    "added": 0.046
+  },
+  "backHaze": {
+    "A": [
+      1.146,
+      0.943,
+      1.015
+    ],
+    "B": [
+      -0.071,
+      0.143,
+      0.091
+    ],
+    "hazy": false,
+    "pairs": {
+      "arm": {
+        "front": [
+          0.729,
+          0.494,
+          0.529
+        ],
+        "back": [
+          0.896,
+          0.855,
+          0.878
+        ],
+        "spread": 0.69
+      },
+      "hair": {
+        "front": [
+          0.333,
+          0.22,
+          0.239
+        ],
+        "back": [
+          0.259,
+          0.161,
+          0.184
+        ],
+        "spread": 0.471
+      },
+      "hand": {
+        "front": [
+          0.941,
+          0.808,
+          0.765
+        ],
+        "back": [
+          0.933,
+          0.796,
+          0.749
+        ],
+        "spread": 0.427
+      },
+      "leg": {
+        "front": [
+          0.843,
+          0.839,
+          0.863
+        ],
+        "back": [
+          0.835,
+          0.839,
+          0.875
+        ],
+        "spread": 0.729
+      },
+      "shoe": {
+        "front": [
+          0.765,
+          0.596,
+          0.667
+        ],
+        "back": [
+          0.859,
+          0.851,
+          0.878
+        ],
+        "spread": 0.659
+      }
+    },
+    "parts": [
+      "arm",
+      "hair",
+      "hand",
+      "leg",
+      "shoe"
+    ],
+    "lifted": [
+      "arm",
+      "shoe"
+    ]
+  },
+  "peplum": {
+    "hem": 0.5251586437225342,
+    "hipJoint": 0.49414053559303284,
+    "vertices": 330,
+    "takeTopBones": 308
+  },
+  "shoulderPieces": [],
+  "clothShell": {
+    "innerPoints": 324,
+    "crossedBefore": 0,
+    "crossedAfter": 0,
+    "bonesCopied": 176,
+    "thickness": 0.002099999925121665,
+    "peplum": true,
+    "otherPartSkipped": 4
+  },
+  "clothFolds": {
+    "faces": 0,
+    "otherFaces": 13,
+    "poseFaces": 3,
+    "leftAfter": 0
+  },
+  "palms": {
+    "hands": {
+      "Left": {
+        "back": "#F7EDEA",
+        "palmBefore": "#D6BFB7",
+        "brightnessBefore": 0.82,
+        "wasOk": true
+      },
+      "Right": {
+        "back": "#FAF5F2",
+        "palmBefore": "#D4C0BB",
+        "brightnessBefore": 0.8,
+        "wasOk": true
+      }
+    },
+    "repainted": false,
+    "palmsMatchSkin": true
+  },
+  "checks": {
+    "partsMatched": true,
+    "noTail": true,
+    "bothEars": true,
+    "earSizeMatchesCard": true,
+    "hairFound": true,
+    "skirtMatchesCard": true,
+    "capeMatchesCard": true,
+    "safetyShorts": true,
+    "handsClear": true,
+    "backMatchesFront": true,
+    "clothWallsClear": true,
+    "noClothFolds": true,
+    "palmsMatchSkin": true
+  }
+}

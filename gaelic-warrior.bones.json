@@ -1,0 +1,278 @@
+{
+  "version": 3,
+  "input": "gaelic-warrior_rigged.glb",
+  "parts": "gaelic-warrior_parts.glb",
+  "output": "gaelic-warrior.glb",
+  "card": {
+    "id": "gaelic-warrior",
+    "sex": "Male",
+    "hair": "short",
+    "ears": "medium",
+    "headwear": "tiny bronze triskele charm with a green centre, beside the base of the ear (right ear)",
+    "garments": [
+      "brigandine jacket (hip length)",
+      "shield pauldron on the left shoulder",
+      "breeches",
+      "tall riding boots"
+    ],
+    "underlayer": "auto",
+    "skirt": "auto",
+    "tailStub": "auto"
+  },
+  "hairColour": "#251616",
+  "hairTear": {
+    "edges": 0,
+    "vertsReweighted": 0,
+    "left": 0
+  },
+  "twoSided": 9,
+  "hiddenPieces": 0,
+  "hairTies": [],
+  "skirtTiers": [],
+  "layerBones": 0,
+  "hemOnBody": [
+    {
+      "part": "tripo_part_2",
+      "vertices": 307
+    }
+  ],
+  "hairFromFace": null,
+  "lowFaceDetails": 0,
+  "faceBelowNeck": 16,
+  "hairOnFace": 1286,
+  "skinUnhaired": 0,
+  "trinketsPinned": 8,
+  "ornamentUnderHair": null,
+  "hair": {
+    "style": "short",
+    "length": 0.037,
+    "chains": [],
+    "thickness": [],
+    "front": [],
+    "tied": []
+  },
+  "armRadius": {
+    "upper": 0.0526,
+    "elbow": 0.0385
+  },
+  "ears": {
+    "size": "medium",
+    "length": 0.078,
+    "bones": {
+      "ear_L": [
+        "ear_L_1",
+        "ear_L_2"
+      ],
+      "ear_R": [
+        "ear_R_1",
+        "ear_R_2"
+      ]
+    }
+  },
+  "garment": {
+    "chains": [],
+    "top": 0.0,
+    "hem": 0.0,
+    "legRadius": {
+      "hip": 0.0518,
+      "knee": 0.0637,
+      "ankle": 0.03
+    }
+  },
+  "cape": {
+    "chains": []
+  },
+  "underlayer": {
+    "meshes": [
+      "TorsoCore"
+    ],
+    "shorts": null,
+    "seat": null
+  },
+  "trims": [],
+  "coatTails": null,
+  "legShell": [],
+  "waistbandUnderTop": 93,
+  "partRoles": {
+    "arm": 16,
+    "face": 23,
+    "leg": 3,
+    "torso": 10,
+    "ear_R": 1,
+    "shoe": 4,
+    "hair": 1,
+    "hand": 2,
+    "ear_L": 1
+  },
+  "tailFacesRemoved": 0,
+  "tailStubFacesRemoved": 0,
+  "armClearance": {
+    "idle.001": {
+      "insideBefore": -0.005499999970197678,
+      "insideAfter": 0.0
+    },
+    "run.001": {
+      "insideBefore": -0.029999999329447746,
+      "insideAfter": 0.0
+    }
+  },
+  "bakedLighting": {
+    "k": 0.156,
+    "applied": true
+  },
+  "paintedShading": {
+    "before": 0.232,
+    "added": 0.0
+  },
+  "backHaze": {
+    "A": [
+      0.957,
+      0.872,
+      0.826
+    ],
+    "B": [
+      -0.019,
+      -0.016,
+      0.009
+    ],
+    "hazy": false,
+    "pairs": {
+      "arm": {
+        "front": [
+          0.263,
+          0.271,
+          0.204
+        ],
+        "back": [
+          0.345,
+          0.325,
+          0.267
+        ],
+        "spread": 0.561
+      },
+      "hair": {
+        "front": [
+          0.216,
+          0.161,
+          0.145
+        ],
+        "back": [
+          0.149,
+          0.09,
+          0.09
+        ],
+        "spread": 0.235
+      },
+      "hand": {
+        "front": [
+          0.831,
+          0.6,
+          0.494
+        ],
+        "back": [
+          0.784,
+          0.522,
+          0.416
+        ],
+        "spread": 0.376
+      },
+      "leg": {
+        "front": [
+          0.357,
+          0.459,
+          0.282
+        ],
+        "back": [
+          0.259,
+          0.333,
+          0.212
+        ],
+        "spread": 0.259
+      },
+      "shoe": {
+        "front": [
+          0.278,
+          0.231,
+          0.173
+        ],
+        "back": [
+          0.227,
+          0.153,
+          0.133
+        ],
+        "spread": 0.235
+      }
+    },
+    "parts": [
+      "arm",
+      "hair",
+      "hand",
+      "leg",
+      "shoe"
+    ],
+    "lifted": [
+      "arm"
+    ]
+  },
+  "peplum": {
+    "hem": 0.5046411752700806,
+    "hipJoint": 0.49023470282554626,
+    "vertices": 151,
+    "takeTopBones": 186
+  },
+  "shoulderPieces": [],
+  "clothShell": {
+    "innerPoints": 567,
+    "crossedBefore": 3,
+    "crossedAfter": 0,
+    "bonesCopied": 72,
+    "thickness": 0.006399999838322401,
+    "peplum": true,
+    "otherPartSkipped": 0
+  },
+  "clothFolds": {
+    "faces": 0,
+    "otherFaces": 4,
+    "poseFaces": 4,
+    "leftAfter": 0
+  },
+  "palms": {
+    "hands": {
+      "Left": {
+        "back": "#F5D6B7",
+        "palmBefore": "#C3795D",
+        "brightnessBefore": 0.62,
+        "wasOk": false,
+        "palmAfter": "#E8B599",
+        "brightnessAfter": 0.87,
+        "paintedTexels": 105555
+      },
+      "Right": {
+        "back": "#F4D4B5",
+        "palmBefore": "#C0785E",
+        "brightnessBefore": 0.62,
+        "wasOk": false,
+        "palmAfter": "#E8B599",
+        "brightnessAfter": 0.88,
+        "paintedTexels": 102375
+      }
+    },
+    "repainted": true,
+    "palmsMatchSkin": true
+  },
+  "checks": {
+    "partsMatched": true,
+    "noTail": true,
+    "bothEars": true,
+    "earSizeMatchesCard": true,
+    "hairFound": true,
+    "skirtMatchesCard": true,
+    "capeMatchesCard": true,
+    "safetyShorts": true,
+    "handsClear": true,
+    "backMatchesFront": true,
+    "clothWallsClear": true,
+    "noClothFolds": true,
+    "palmsMatchSkin": true
+  }
+}

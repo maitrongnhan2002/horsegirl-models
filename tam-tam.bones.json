@@ -1,0 +1,428 @@
+{
+  "version": 3,
+  "input": "tam-tam_rigged.glb",
+  "parts": "tam-tam_parts.glb",
+  "output": "tam-tam.glb",
+  "card": {
+    "id": "tam-tam",
+    "sex": "Female",
+    "hair": "long",
+    "hairTie": "ponytail",
+    "ears": "medium",
+    "headwear": "tiny gold gong disc, beside the base of the ear (left ear)",
+    "garments": [
+      "cropped drum-major jacket (waist length)",
+      "satin sash",
+      "short flared skirt (mid-thigh)",
+      "knee-high majorette boots"
+    ],
+    "underlayer": "auto",
+    "skirt": "auto",
+    "tailStub": "auto"
+  },
+  "hairColour": "#6D3E2E",
+  "hairTear": {
+    "edges": 58,
+    "vertsReweighted": 237,
+    "left": 7
+  },
+  "twoSided": 367,
+  "hiddenPieces": 0,
+  "hairTies": [],
+  "skirtTiers": [],
+  "layerBones": 341,
+  "hemOnBody": [
+    {
+      "part": "tripo_part_8",
+      "vertices": 132
+    },
+    {
+      "part": "tripo_part_2",
+      "vertices": 125
+    }
+  ],
+  "hairFromFace": null,
+  "lowFaceDetails": 0,
+  "faceBelowNeck": 0,
+  "hairOnFace": 1329,
+  "skinUnhaired": 20,
+  "trinketsPinned": 0,
+  "ornamentUnderHair": null,
+  "hair": {
+    "style": "bob",
+    "length": 0.057,
+    "chains": [
+      [
+        "hair_1_1",
+        "hair_1_2",
+        "hair_1_3"
+      ],
+      [
+        "hair_2_1",
+        "hair_2_2",
+        "hair_2_3"
+      ],
+      [
+        "hair_3_1",
+        "hair_3_2",
+        "hair_3_3",
+        "hair_3_4",
+        "hair_3_5",
+        "hair_3_6"
+      ]
+    ],
+    "thickness": [
+      [
+        0.0210999995470047,
+        0.03099999949336052,
+        0.023099999874830246
+      ],
+      [
+        0.026900000870227814,
+        0.027000000700354576,
+        0.02800000086426735
+      ],
+      [
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806,
+        0.05000000074505806
+      ]
+    ],
+    "front": [],
+    "tied": [
+      2
+    ]
+  },
+  "armRadius": {
+    "upper": 0.0479,
+    "elbow": 0.0321
+  },
+  "ears": {
+    "size": "medium",
+    "length": 0.091,
+    "bones": {
+      "ear_L": [
+        "ear_L_1",
+        "ear_L_2"
+      ],
+      "ear_R": [
+        "ear_R_1",
+        "ear_R_2"
+      ]
+    }
+  },
+  "garment": {
+    "chains": [
+      [
+        "skirt_1_1",
+        "skirt_1_2",
+        "skirt_1_3"
+      ],
+      [
+        "skirt_2_1",
+        "skirt_2_2",
+        "skirt_2_3"
+      ],
+      [
+        "skirt_3_1",
+        "skirt_3_2",
+        "skirt_3_3"
+      ],
+      [
+        "skirt_4_1",
+        "skirt_4_2",
+        "skirt_4_3"
+      ],
+      [
+        "skirt_5_1",
+        "skirt_5_2",
+        "skirt_5_3"
+      ],
+      [
+        "skirt_6_1",
+        "skirt_6_2",
+        "skirt_6_3"
+      ],
+      [
+        "skirt_7_1",
+        "skirt_7_2",
+        "skirt_7_3"
+      ],
+      [
+        "skirt_8_1",
+        "skirt_8_2",
+        "skirt_8_3"
+      ],
+      [
+        "skirt_9_1",
+        "skirt_9_2",
+        "skirt_9_3"
+      ],
+      [
+        "skirt_10_1",
+        "skirt_10_2",
+        "skirt_10_3"
+      ]
+    ],
+    "top": 0.5461651086807251,
+    "hem": 0.3854421079158783,
+    "legRadius": {
+      "hip": 0.0474,
+      "knee": 0.0788,
+      "ankle": 0.0318
+    }
+  },
+  "cape": {
+    "chains": []
+  },
+  "underlayer": {
+    "meshes": [
+      "SafetyShorts",
+      "TorsoCore"
+    ],
+    "shorts": {
+      "bottom": 0.43544211983680725,
+      "top": 0.5475780963897705,
+      "faces": 429
+    },
+    "seat": null
+  },
+  "trims": [
+    {
+      "part": "2",
+      "on": "43",
+      "vertices": 106
+    },
+    {
+      "part": "7",
+      "on": "43",
+      "vertices": 60
+    },
+    {
+      "part": "10",
+      "on": "43",
+      "vertices": 43
+    },
+    {
+      "part": "26",
+      "on": "43",
+      "vertices": 109
+    },
+    {
+      "part": "32",
+      "on": "43",
+      "vertices": 73
+    }
+  ],
+  "coatTails": null,
+  "legShell": [
+    {
+      "outer": "18",
+      "inner": "33",
+      "vertices": 104
+    }
+  ],
+  "waistbandUnderTop": 291,
+  "partRoles": {
+    "hair": 2,
+    "torso": 18,
+    "hand": 2,
+    "leg": 6,
+    "face": 11,
+    "shoe": 1,
+    "skirt": 1,
+    "ear_L": 1,
+    "arm": 3,
+    "ear_R": 1
+  },
+  "tailFacesRemoved": 0,
+  "tailStubFacesRemoved": 0,
+  "armClearance": {
+    "idle.001": {
+      "insideBefore": 0.07270000129938126,
+      "insideAfter": 0.0
+    },
+    "run.001": {
+      "insideBefore": 0.031700000166893005,
+      "insideAfter": 0.0
+    }
+  },
+  "bakedLighting": {
+    "k": 0.101,
+    "applied": true
+  },
+  "paintedShading": {
+    "before": 0.098,
+    "added": 0.0
+  },
+  "backHaze": {
+    "A": [
+      1.066,
+      1.113,
+      1.04
+    ],
+    "B": [
+      -0.047,
+      -0.089,
+      -0.032
+    ],
+    "hazy": false,
+    "pairs": {
+      "arm": {
+        "front": [
+          0.729,
+          0.267,
+          0.204
+        ],
+        "back": [
+          0.753,
+          0.102,
+          0.153
+        ],
+        "spread": 0.529
+      },
+      "hair": {
+        "front": [
+          0.4,
+          0.216,
+          0.184
+        ],
+        "back": [
+          0.373,
+          0.235,
+          0.18
+        ],
+        "spread": 0.447
+      },
+      "hand": {
+        "front": [
+          0.875,
+          0.667,
+          0.588
+        ],
+        "back": [
+          0.878,
+          0.667,
+          0.588
+        ],
+        "spread": 0.303
+      },
+      "leg": {
+        "front": [
+          0.792,
+          0.557,
+          0.478
+        ],
+        "back": [
+          0.796,
+          0.549,
+          0.471
+        ],
+        "spread": 0.596
+      },
+      "shoe": {
+        "front": [
+          0.855,
+          0.855,
+          0.855
+        ],
+        "back": [
+          0.855,
+          0.851,
+          0.851
+        ],
+        "spread": 0.729
+      }
+    },
+    "parts": [
+      "arm",
+      "hair",
+      "hand",
+      "leg",
+      "shoe"
+    ],
+    "lifted": []
+  },
+  "peplum": null,
+  "shoulderPieces": [],
+  "clothShell": {
+    "innerPoints": 669,
+    "crossedBefore": 62,
+    "crossedAfter": 0,
+    "bonesCopied": 130,
+    "thickness": 0.00800000037997961,
+    "otherPartSkipped": 0
+  },
+  "clothFolds": {
+    "faces": 132,
+    "otherFaces": 157,
+    "poseFaces": 10,
+    "leftAfter": 0
+  },
+  "palms": {
+    "hands": {
+      "Left": {
+        "back": "#E8C2AE",
+        "palmBefore": "#E2A996",
+        "brightnessBefore": 0.9,
+        "wasOk": true
+      },
+      "Right": {
+        "back": "#E9C2AF",
+        "palmBefore": "#E2A995",
+        "brightnessBefore": 0.89,
+        "wasOk": true
+      }
+    },
+    "repainted": false,
+    "palmsMatchSkin": true
+  },
+  "checks": {
+    "partsMatched": true,
+    "noTail": true,
+    "bothEars": true,
+    "earSizeMatchesCard": true,
+    "hairFound": true,
+    "skirtMatchesCard": true,
+    "capeMatchesCard": true,
+    "safetyShorts": true,
+    "handsClear": true,
+    "backMatchesFront": true,
+    "clothWallsClear": true,
+    "noClothFolds": false,
+    "palmsMatchSkin": true
+  },
+  "skirtBonesMovedOut": [
+    0.008,
+    0.012,
+    0.012
+  ],
+  "skirtBonesFix": {
+    "tool": "tools/skirt_bones_clear.py",
+    "date": "2026-12-16",
+    "moved": [
+      {
+        "bone": "skirt_1_2",
+        "out": 0.008,
+        "clearBefore": -0.0021,
+        "clearAfter": 0.0055
+      },
+      {
+        "bone": "skirt_5_2",
+        "out": 0.012,
+        "clearBefore": -0.0064,
+        "clearAfter": 0.0051
+      },
+      {
+        "bone": "skirt_6_2",
+        "out": 0.012,
+        "clearBefore": -0.0067,
+        "clearAfter": 0.0044
+      }
+    ],
+    "tipsStillInside": 0
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "version": 3,
+  "input": "rigged.glb",
+  "parts": "parts.glb",
+  "output": "elusive-pimpernel.glb",
+  "card": {
+    "id": "elusive-pimpernel",
+    "sex": "Male",
+    "hair": "bob",
+    "ears": "medium",
+    "headwear": "tiny scarlet-red five-petal pimpernel flower beside the base of the ear (right ear)",
+    "garments": [
+      "fitted hip-length gold brocade bandhgala racing jacket with a short mandarin collar and small gold buttons",
+      "broad scarlet-red waist belt",
+      "fitted gold sleeves with narrow scarlet cuffs embroidered with a tiny flower",
+      "cream fitted jodhpur riding breeches",
+      "polished tan-brown knee-high riding boots"
+    ],
+    "underlayer": "auto",
+    "skirt": "auto",
+    "tailStub": "auto",
+    "partRoles": {
+      "tripo_part_21": "arm",
+      "tripo_part_26": "arm",
+      "tripo_part_29": "arm",
+      "tripo_part_32": "arm"
+    },
+    "removeBakedLighting": "off",
+    "pinTrinkets": "off"
+  },
+  "hairColour": "#B36C43",
+  "hairTear": {
+    "edges": 25,
+    "vertsReweighted": 137,
+    "left": 8
+  },
+  "twoSided": 0,
+  "hiddenPieces": 0,
+  "hairTies": [],
+  "skirtTiers": [],
+  "layerBones": 0,
+  "hemOnBody": [
+    {
+      "part": "tripo_part_3",
+      "vertices": 6
+    }
+  ],
+  "hairFromFace": null,
+  "lowFaceDetails": 0,
+  "faceBelowNeck": 10,
+  "hairOnFace": 2073,
+  "skinUnhaired": 86,
+  "trinketsPinned": 0,
+  "ornamentUnderHair": null,
+  "hair": {
+    "style": "bob",
+    "length": 0.096,
+    "chains": [
+      [
+        "hair_1_1",
+        "hair_1_2",
+        "hair_1_3"
+      ],
+      [
+        "hair_2_1",
+        "hair_2_2",
+        "hair_2_3"
+      ],
+      [
+        "hair_3_1",
+        "hair_3_2",
+        "hair_3_3"
+      ],
+      [
+        "hair_4_1",
+        "hair_4_2",
+        "hair_4_3"
+      ]
+    ],
+    "thickness": [
+      [
+        0.026499999687075615,
+        0.0210999995470047,
+        0.015699999406933784
+      ],
+      [
+        0.024700000882148743,
+        0.023000000044703484,
+        0.015300000086426735
+      ],
+      [
+        0.023499999195337296,
+        0.02239999920129776,
+        0.01510000042617321
+      ],
+      [
+        0.025299999862909317,
+        0.020999999716877937,
+        0.016599999740719795
+      ]
+    ],
+    "front": [],
+    "tied": []
+  },
+  "armRadius": {
+    "upper": 0.0417,
+    "elbow": 0.0304
+  },
+  "ears": {
+    "size": "medium",
+    "length": 0.075,
+    "bones": {
+      "ear_L": [
+        "ear_L_1",
+        "ear_L_2"
+      ],
+      "ear_R": [
+        "ear_R_1",
+        "ear_R_2"
+      ]
+    }
+  },
+  "garment": {
+    "chains": [],
+    "top": 0.0,
+    "hem": 0.0,
+    "legRadius": {
+      "hip": 0.0517,
+      "knee": 0.0731,
+      "ankle": 0.0314
+    }
+  },
+  "cape": {
+    "chains": []
+  },
+  "underlayer": {
+    "meshes": [
+      "TorsoCore"
+    ],
+    "shorts": null,
+    "seat": null
+  },
+  "trims": [],
+  "coatTails": null,
+  "legShell": [],
+  "waistbandUnderTop": 32,
+  "partRoles": {
+    "hair": 1,
+    "face": 22,
+    "arm": 16,
+    "torso": 7,
+    "leg": 3,
+    "hand": 2,
+    "headwear": 2,
+    "ear_R": 1,
+    "ear_L": 1
+  },
+  "earPieces": {
+    "parts": [],
+    "islands": 0
+  },
+  "holesPatched": 0,
+  "tailFacesRemoved": 0,
+  "tailStubFacesRemoved": 0,
+  "armClearance": {
+    "idle.001": {
+      "insideBefore": -0.02160000056028366,
+      "insideAfter": 0.0
+    },
+    "run.001": {
+      "insideBefore": -0.027899999171495438,
+      "insideAfter": 0.0
+    }
+  },
+  "bakedLighting": {
+    "k": 0.0,
+    "applied": false
+  },
+  "paintedShading": {
+    "before": 0.1,
+    "added": 0.0
+  },
+  "backHaze": {
+    "A": [
+      0.4,
+      0.4,
+      0.534
+    ],
+    "B": [
+      0.6,
+      0.6,
+      0.239
+    ],
+    "hazy": false,
+    "pairs": {
+      "arm": {
+        "front": [
+          0.02,
+          0.004,
+          0.008
+        ],
+        "back": [
+          0.886,
+          0.722,
+          0.341
+        ],
+        "spread": 0.773
+      },
+      "hair": {
+        "front": [
+          0.737,
+          0.459,
+          0.286
+        ],
+        "back": [
+          0.71,
+          0.435,
+          0.275
+        ],
+        "spread": 0.161
+      },
+      "hand": {
+        "front": [
+          0.929,
+          0.8,
+          0.722
+        ],
+        "back": [
+          0.925,
+          0.8,
+          0.722
+        ],
+        "spread": 0.176
+      },
+      "leg": {
+        "front": [
+          0.776,
+          0.639,
+          0.478
+        ],
+        "back": [
+          0.796,
+          0.631,
+          0.416
+        ],
+        "spread": 0.561
+      }
+    },
+    "parts": [
+      "arm",
+      "hair",
+      "hand",
+      "leg"
+    ],
+    "lifted": [
+      "arm"
+    ]
+  },
+  "peplum": {
+    "hem": 0.45285770297050476,
+    "hipJoint": 0.498046875,
+    "vertices": 379,
+    "takeTopBones": 292
+  },
+  "shoulderPieces": [],
+  "clothShell": {
+    "innerPoints": 186,
+    "crossedBefore": 0,
+    "crossedAfter": 0,
+    "bonesCopied": 158,
+    "thickness": 0.007600000128149986,
+    "peplum": true,
+    "otherPartSkipped": 0
+  },
+  "clothFolds": {
+    "faces": 0,
+    "otherFaces": 0,
+    "poseFaces": 0,
+    "leftAfter": 0
+  },
+  "palms": {
+    "hands": {
+      "Left": {
+        "back": "#F4E3D0",
+        "palmBefore": "#EBC8B3",
+        "brightnessBefore": 0.9,
+        "wasOk": true
+      },
+      "Right": {
+        "back": "#F4E1CF",
+        "palmBefore": "#EBCAB5",
+        "brightnessBefore": 0.91,
+        "wasOk": true
+      }
+    },
+    "repainted": false,
+    "palmsMatchSkin": true
+  },
+  "animUnits": {
+    "fixed": false,
+    "animations": []
+  },
+  "skirtBonesMovedOut": [],
+  "checks": {
+    "partsMatched": true,
+    "noTail": true,
+    "bothEars": true,
+    "earSizeMatchesCard": true,
+    "hairFound": true,
+    "skirtMatchesCard": true,
+    "capeMatchesCard": true,
+    "safetyShorts": true,
+    "handsClear": true,
+    "backMatchesFront": true,
+    "clothWallsClear": true,
+    "noClothFolds": true,
+    "palmsMatchSkin": true
+  }
+}
